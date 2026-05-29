@@ -1,0 +1,23 @@
+# 依赖
+node_modules/
+target/
+
+# 日志
+*.log
+log/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 环境变量
+.env
+.env.local
+
+# 构建产物
+dist/
